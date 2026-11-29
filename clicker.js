@@ -1,4 +1,4 @@
-let batatas = 999999;
+let batatas = 0;
 let click =1;
 let niveluva = 0;
 let ganholuva = [2, 5, 10, 25, 50]
