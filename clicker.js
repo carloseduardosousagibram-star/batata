@@ -1,5 +1,5 @@
 const textoganho = document.querySelector(".ganhopors")
-let batatas = 0;
+let batatas = 10000000;
 let click =1;
 let niveluva = 0;
 let ganholuva = [1, 3, 5, 15, 25]
@@ -36,9 +36,9 @@ if (batatas >= precoluva[niveluva] &&
     contador.textContent = `${batatas} 🥔 `
     click += ganholuva[niveluva]
     niveluva++
-    upgrade.textContent = `Luva ${precoluva[niveluva]}`
+    upgrade.textContent = `upgrade ${precoluva[niveluva]}`
 if (niveluva < precoluva.length) {
-    upgrade.textContent = `Luva ${precoluva[niveluva]}`;
+    upgrade.textContent = `Upgrade ${precoluva[niveluva]}`;
 } else {
     upgrade.textContent = "NÍVEL MÁXIMO!";
 }
@@ -64,11 +64,11 @@ contador.textContent = `${batatas} 🥔 `
 ganhopors += ganhotrator[niveltrator]
 textoganho.textContent = `Ganho por s (  ${ganhopors} ) `;
 niveltrator++
-trator.textContent = `Trator ${precotrator[niveltrator]}`
+trator.textContent = `upgrade ${precotrator[niveltrator]}`
 
 }
 if (niveltrator < precotrator.length) {
-    trator.textContent = `Trator ${precotrator[niveltrator]}`;
+    trator.textContent = `Upgrade ${precotrator[niveltrator]}`;
 }else {
     trator.textContent = "NÍVEL MÁXIMO!";
 }})
@@ -95,11 +95,11 @@ contador.textContent = `${batatas} 🥔 `
 
 click += ganhopa[nivelpa]
 nivelpa++
-pa.textContent = `Pá ${precopa[nivelpa]}`;
+pa.textContent = `upgrade ${precopa[nivelpa]}`;
 }
 
 if (nivelpa < precopa.length) {
-pa.textContent = `Pá ${precopa[nivelpa]}`;
+pa.textContent = `upgrade ${precopa[nivelpa]}`;
 } else {
     pa.textContent = "NÍVEL MÁXIMO!";
 
@@ -124,11 +124,11 @@ contador.textContent = `${batatas} 🥔 `
 ganhopors += ganhocolheitadeira[nivelcolheitadeira]
 textoganho.textContent = `Ganho por s ( ${ganhopors} )`;
 nivelcolheitadeira++
-colheitadeira.textContent = `Colheitadeira ${precocolheitadeira[nivelcolheitadeira]}`;
+colheitadeira.textContent = `upgrade ${precocolheitadeira[nivelcolheitadeira]}`;
 }
 
 if (nivelcolheitadeira < precocolheitadeira.length) {
-colheitadeira.textContent = `Colheitadeira ${precocolheitadeira[nivelcolheitadeira]}`;
+colheitadeira.textContent = `upgrade ${precocolheitadeira[nivelcolheitadeira]}`;
 } else {
     colheitadeira.textContent = "NÍVEL MÁXIMO!";
 
