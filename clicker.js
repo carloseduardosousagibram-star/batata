@@ -1,5 +1,5 @@
 const textoganho = document.querySelector(".ganhopors")
-let batatas = 10000000;
+let batatas = 0;
 let click =1;
 let niveluva = 0;
 let ganholuva = [1, 3, 5, 15, 25]
